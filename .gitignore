@@ -21,3 +21,11 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# variáveis de ambiente (senhas, URIs de banco, chaves) — nunca commitar
+.env
+.env.*
+!.env.example
+
+# configurações pessoais do Claude Code
+.claude/settings.local.json

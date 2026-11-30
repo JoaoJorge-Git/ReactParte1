@@ -3,6 +3,7 @@ import ReactDOM from 'react-dom/client'; //Pacote react que conecta a interface 
 import App from './App'; // Chamando o App.js
 import App2 from './App2'; 
 import App3 from './App3'; 
+import App4 from './App4'; 
 
 
 //const root = ReactDOM.createRoot(document.getElementById('root')).render(<App />)//Cria uma raiz para exibir componentes Reac no navegador usando um node DOM, o index.html é essa raiz
@@ -23,6 +24,9 @@ setInterval(() => {
     contador += 1
 }, 1000)*/
 
-ReactDOM.createRoot(document.getElementById('root')).render(<App3 />)
+//ReactDOM.createRoot(document.getElementById('root')).render(<App3 />)
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App4 />)
+
 
 
