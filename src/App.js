@@ -12,7 +12,8 @@ const Hello = (props) => {//props é um parâmetro que permite a passagem de dad
 
 const App = () => {
     const nome = 'Peter'
-    const idade = 10
+    const idade = 10 
+    
 
 
     return (
