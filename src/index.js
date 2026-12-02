@@ -4,6 +4,8 @@ import App from './App'; // Chamando o App.js
 import App2 from './App2'; 
 import App3 from './App3'; 
 import App4 from './App4'; 
+import App5 from './App5'; 
+import App6 from './App6'; 
 
 
 //const root = ReactDOM.createRoot(document.getElementById('root')).render(<App />)//Cria uma raiz para exibir componentes Reac no navegador usando um node DOM, o index.html é essa raiz
@@ -26,7 +28,11 @@ setInterval(() => {
 
 //ReactDOM.createRoot(document.getElementById('root')).render(<App3 />)
 
-ReactDOM.createRoot(document.getElementById('root')).render(<App4 />)
+//ReactDOM.createRoot(document.getElementById('root')).render(<App4 />)
+
+//ReactDOM.createRoot(document.getElementById('root')).render(<App5 />)
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App6 />)
 
 
 
